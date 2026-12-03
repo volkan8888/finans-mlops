@@ -3,56 +3,56 @@
   "nw_lag": 4,
   "benchmark": "SPY",
   "coverage": {
-    "n_prediction_days": 23,
+    "n_prediction_days": 24,
     "first_date": "2026-10-29",
-    "last_date": "2026-12-01",
+    "last_date": "2026-12-03",
     "n_files_skipped": 0,
     "skipped_files": []
   },
-  "n_realized": 836,
+  "n_realized": 880,
   "n_unrealized": 176,
   "quantiles": [
     {
       "quantile": "q0",
-      "n_days": 19,
-      "mean_return": -0.012474366585658656,
-      "vs_benchmark": -0.015202538618993651
+      "n_days": 20,
+      "mean_return": -0.008217977735943677,
+      "vs_benchmark": -0.010954978906133261
     },
     {
       "quantile": "q1",
-      "n_days": 19,
-      "mean_return": -0.010970398343264642,
-      "vs_benchmark": -0.013698570376599637
+      "n_days": 20,
+      "mean_return": -0.008378914254916516,
+      "vs_benchmark": -0.0111159154251061
     },
     {
       "quantile": "q2",
-      "n_days": 19,
-      "mean_return": -0.00824088185167696,
-      "vs_benchmark": -0.010969053885011956
+      "n_days": 20,
+      "mean_return": -0.008241834167919014,
+      "vs_benchmark": -0.010978835338108598
     },
     {
       "quantile": "q3",
-      "n_days": 19,
-      "mean_return": 0.0042042395511271745,
-      "vs_benchmark": 0.0014760675177921787
+      "n_days": 20,
+      "mean_return": 0.004644546632229185,
+      "vs_benchmark": 0.0019075454620396007
     },
     {
       "quantile": "q4",
-      "n_days": 19,
-      "mean_return": -0.004325821014396848,
-      "vs_benchmark": -0.007053993047731844
+      "n_days": 20,
+      "mean_return": -0.00450363480415781,
+      "vs_benchmark": -0.007240635974347395
     }
   ],
   "unrealized_payi": {
-    "toplam": 1012,
-    "gerceklesen": 836,
+    "toplam": 1056,
+    "gerceklesen": 880,
     "bekleyen": 176,
-    "oran": 0.1739
+    "oran": 0.1667
   },
   "ust_kantil_eksi_evren": {
-    "n_gun": 19,
-    "ortalama": 0.001897,
-    "t_nw": 0.2097,
+    "n_gun": 20,
+    "ortalama": 0.000361,
+    "t_nw": 0.0397,
     "seri": [
       {
         "date": "2026-10-29",
@@ -128,14 +128,18 @@
       },
       {
         "date": "2026-11-24",
-        "deger": -0.026548
+        "deger": -0.025337
+      },
+      {
+        "date": "2026-11-25",
+        "deger": -0.03002
       }
     ]
   },
   "ust_eksi_alt_kantil": {
-    "n_gun": 19,
-    "ortalama": 0.008149,
-    "t_nw": 0.5024,
+    "n_gun": 20,
+    "ortalama": 0.003714,
+    "t_nw": 0.2198,
     "seri": [
       {
         "date": "2026-10-29",
@@ -211,19 +215,23 @@
       },
       {
         "date": "2026-11-24",
-        "deger": -0.04206
+        "deger": -0.040706
+      },
+      {
+        "date": "2026-11-25",
+        "deger": -0.08189
       }
     ]
   },
   "status": "ok",
   "overall": {
-    "mean_ic": 0.1096,
-    "std_ic": 0.3789,
-    "icir": 0.2891,
-    "t_stat": 1.2602,
-    "t_nw": 0.8288,
-    "positive_share": 0.6316,
-    "n_days": 19.0
+    "mean_ic": 0.0824,
+    "std_ic": 0.3885,
+    "icir": 0.2121,
+    "t_stat": 0.9487,
+    "t_nw": 0.6017,
+    "positive_share": 0.6,
+    "n_days": 20.0
   },
   "alerts": []
 }
